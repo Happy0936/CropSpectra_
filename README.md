@@ -6,7 +6,7 @@
 ---
 
 🔗 **Live Deployment (Render – Free Tier):**  
-[[https://your-render-app-link](https://cropspectra.onrender.com)](https://cropspectra-v2.onrender.com/)
+(https://cropspectra-v2.onrender.com/)
 
 ⚠️ *Note:* Due to limited resources in Render Free Tier, live image prediction is not supported in the deployed version.
 
