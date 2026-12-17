@@ -8,7 +8,6 @@
 🔗 **Live Deployment (Render – Free Tier):**  
 (https://cropspectra-v2.onrender.com/)
 
-⚠️ *Note:* Due to limited resources in Render Free Tier, live image prediction is not supported in the deployed version.
 
 ---
 
