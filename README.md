@@ -66,14 +66,14 @@ CropSpectra-v2/
 ├── crop_disease_model.h5      # Original trained Keras model (MobileNetV2 + Dense layers)
 ├── train_features.npy         # Feature vectors of the 6,370 training images (for the "is this a leaf?" check)
 ├── classes.json               # Model output index -> class name (17 entries, see below)
-├── disease_info.json       # Description / symptoms / treatment / prevention per class
-├── generate_classes.py     # Builds classes.json from a dataset folder
-├── tools/convert_to_tflite.py  # Re-creates the .tflite model from the .h5 after retraining
+├── disease_info.json          # Description / symptoms / treatment / prevention per class
+├── generate_classes.py        # Builds classes.json from a dataset folder
+├── tools/convert_to_tflite.py # Re-creates the .tflite model from the .h5 after retraining
 ├── requirements.txt
-├── render.yaml             # Render deployment (Blueprint)
-├── Procfile, Dockerfile    # Heroku-style / Docker hosts
-├── templates/              # HTML pages
-└── static/                 # CSS; uploads/ and audio/ are created at runtime
+├── render.yaml                # Render deployment (Blueprint)
+├── Procfile, Dockerfile       # Heroku-style / Docker hosts
+├── templates/                 # HTML pages
+└── static/                    # CSS; uploads/ and audio/ are created at runtime
 ```
 
 `users.db`, `feedback.csv`, `static/uploads/` and `static/audio/` are created when the app runs and are git-ignored, because they hold user data.
