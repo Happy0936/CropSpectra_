@@ -2,8 +2,6 @@
 
 **CropSpectra** detects diseases in **Tomato, Potato and Bell Pepper** leaves from a photo, using a deep-learning model (MobileNetV2 transfer learning) trained on the PlantVillage dataset, served with lightweight TensorFlow Lite (LiteRT) so it runs in about 100 MB of RAM. Results can be read aloud and translated into Hindi, Bengali, Marathi and Bhojpuri.
 
-This is a cleaned-up and bug-fixed version of the original [CropSpectra_](https://github.com/Happy0936/CropSpectra_) project. See [What changed in v2](#-what-changed-in-v2).
-
 🌐 **Live app:** https://cropspectra-v2.onrender.com (demo login: `crop` / `crop`; the free server sleeps when idle, so the first load can take up to a minute)
 
 🎬 **Demo video:** [Google Drive](https://drive.google.com/file/d/1mtTWTxgSH-9ywMLUkEI0A8AfShqNm6MB/view?usp=sharing)
